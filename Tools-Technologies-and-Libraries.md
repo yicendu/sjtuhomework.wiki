@@ -3,6 +3,7 @@
 1. Install VS 2017 and make sure the component
 
 [Visual Studio IDE 2017](https://visualstudio.microsoft.com/vs/)
+
 2. Deploy Qt environment.
 You have two ways for this step.
 One is just to download [Qt windows](http://download.qt.io/archive/qt/5.11/5.11.2/qt-opensource-windows-x86-5.11.2.exe) and follow the wizard.(I haven't tested it)
