@@ -1,6 +1,6 @@
 # VisualStudio 2017 + Qt5.11
 ## Installation
-1.Install VS 2017 and make sure the component
+1.Install VS 2017.
 
 [Visual Studio IDE 2017](https://visualstudio.microsoft.com/vs/)
 
